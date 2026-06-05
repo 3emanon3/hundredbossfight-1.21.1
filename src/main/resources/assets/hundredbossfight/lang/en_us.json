@@ -1,0 +1,19 @@
+{
+  "itemGroup.hundredbossfight": "Hundred Boss Fight",
+  "block.hundredbossfight.junefirstjinx_altar": "June First Jinx Altar",
+  "entity.hundredbossfight.junefirstjinx": "June First Jinx",
+  "message.hundredbossfight.junefirstjinx_altar.missing_saplings": "Four saplings must surround the altar.",
+  "message.hundredbossfight.junefirstjinx_altar.missing_dirt": "The 3x3 layer below the altar must be dirt or grass blocks.",
+  "message.hundredbossfight.junefirstjinx_altar.not_enough_height": "There is not enough vertical space above the altar.",
+  "message.hundredbossfight.junefirstjinx_altar.peaceful": "June First Jinx cannot be summoned on Peaceful difficulty.",
+  "message.hundredbossfight.junefirstjinx_altar.nearby_encounter": "June First Jinx is already near this area.",
+  "message.hundredbossfight.junefirstjinx_altar.success": "June First Jinx is descending.",
+
+  "hundredbossfight.configuration.title": "HundredBossFight Configs",
+  "hundredbossfight.configuration.section.hundredbossfight.common.toml": "HundredBossFight Configs",
+  "hundredbossfight.configuration.section.hundredbossfight.common.toml.title": "HundredBossFight Configs",
+  "hundredbossfight.configuration.items": "Item List",
+  "hundredbossfight.configuration.logDirtBlock": "Log Dirt Block",
+  "hundredbossfight.configuration.magicNumberIntroduction": "Magic Number Text",
+  "hundredbossfight.configuration.magicNumber": "Magic Number"
+}

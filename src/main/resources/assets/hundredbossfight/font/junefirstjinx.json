@@ -1,0 +1,10 @@
+{
+  "providers": [
+    {
+      "type": "ttf",
+      "file": "hundredbossfight:harmonyos_sans_sc_medium.ttf",
+      "size": 18.0,
+      "oversample": 4.0
+    }
+  ]
+}

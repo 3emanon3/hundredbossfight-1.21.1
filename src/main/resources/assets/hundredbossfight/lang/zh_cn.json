@@ -1,0 +1,19 @@
+{
+  "itemGroup.hundredbossfight": "Hundred Boss Fight",
+  "block.hundredbossfight.junefirstjinx_altar": "儿童劫祭坛",
+  "entity.hundredbossfight.junefirstjinx": "儿童劫",
+  "message.hundredbossfight.junefirstjinx_altar.missing_saplings": "祭坛东南西北四格需要各放一棵树苗。",
+  "message.hundredbossfight.junefirstjinx_altar.missing_dirt": "祭坛下方一层的 3x3 区域必须都是泥土或草方块。",
+  "message.hundredbossfight.junefirstjinx_altar.not_enough_height": "祭坛上方没有足够的垂直空间。",
+  "message.hundredbossfight.junefirstjinx_altar.peaceful": "和平难度无法召唤儿童劫。",
+  "message.hundredbossfight.junefirstjinx_altar.nearby_encounter": "这片区域附近已经有儿童劫正在降临或存活。",
+  "message.hundredbossfight.junefirstjinx_altar.success": "儿童劫正在降临。",
+
+  "hundredbossfight.configuration.title": "HundredBossFight 配置",
+  "hundredbossfight.configuration.section.hundredbossfight.common.toml": "HundredBossFight 配置",
+  "hundredbossfight.configuration.section.hundredbossfight.common.toml.title": "HundredBossFight 配置",
+  "hundredbossfight.configuration.items": "物品列表",
+  "hundredbossfight.configuration.logDirtBlock": "记录泥土方块",
+  "hundredbossfight.configuration.magicNumberIntroduction": "魔法数字文本",
+  "hundredbossfight.configuration.magicNumber": "魔法数字"
+}

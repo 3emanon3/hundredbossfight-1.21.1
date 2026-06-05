@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "hundredbossfight:item/junefirstjinx_altar"
+  }
+}
